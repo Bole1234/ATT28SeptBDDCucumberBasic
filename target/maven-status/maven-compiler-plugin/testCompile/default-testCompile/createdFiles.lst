@@ -1,0 +1,13 @@
+steps\LoginSteps.class
+Runner\ProfileRunner.class
+Runner\LoginRunner.class
+steps\OrdersSteps.class
+Runner\scenariOutlineRunner.class
+steps\RegistratioinSteps.class
+Runner\RegistrationRunner.class
+Runner\LoginWithDataRunner.class
+hooks\Myhooks.class
+steps\LoginWithDataSteps.class
+steps\ProfileSteps.class
+Runner\OrdersRunner.class
+steps\ScenarioOutlineSteps.class
